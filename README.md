@@ -7,4 +7,4 @@ __Project Description:__ REST API project. Gathered data from dog breed health A
 
 __REST API URL:__ https://breedhealthscore.com/api/breeds.json
 
-__Collaborator:__ Roy Jones (rjones26@my.waketech.edu)
+__Collaborator:__ Roy Jones (rjones26@my.waketech.edu) [ACCEPTED]
